@@ -52,7 +52,7 @@ pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-gmp
 
 **Option 2: Visual Studio**
 1. Install Visual Studio with C++ support
-2. Download and build [GMP for Windows](https://gmplib.org/)
+2. Download and build [GMP for Windows](https://github.com/gx/gmp)
 3. Configure paths accordingly
 
 ## Compilation
